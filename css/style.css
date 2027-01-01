@@ -294,3 +294,5 @@ form button:hover { background: var(--brand-dark); }
 .video-card p { color: var(--muted); font-size: 0.9rem; margin-top: 0.35rem; }
 
 :focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+html { scroll-behavior: smooth; }
