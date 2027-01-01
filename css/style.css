@@ -304,3 +304,5 @@ img, video, iframe { max-width: 100%; }
 p, li, h1, h2, h3 { overflow-wrap: anywhere; }
 
 button { cursor: pointer; } button:hover { filter: brightness(1.1); }
+
+@media print { nav, button { display: none !important; } }
