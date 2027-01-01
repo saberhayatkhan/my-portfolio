@@ -9,3 +9,5 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("a[href^=http]").forEach(function (a) { a.target = "_blank"; a.rel = "noopener noreferrer"; }); });
+
+document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("img, iframe").forEach(function (el) { el.setAttribute("loading", "lazy"); }); });
