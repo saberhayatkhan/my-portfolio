@@ -298,3 +298,5 @@ form button:hover { background: var(--brand-dark); }
 html { scroll-behavior: smooth; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+
+img, video, iframe { max-width: 100%; }
