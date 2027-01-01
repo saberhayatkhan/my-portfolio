@@ -371,3 +371,5 @@ body, .card, .hero, .post, input, textarea {
   .nav-list a { padding: .65rem .75rem; }
   .rating-options { gap: .6rem; }
 }
+
+@media (max-width: 768px) { .media-grid { grid-template-columns: minmax(0, 1fr); } }
