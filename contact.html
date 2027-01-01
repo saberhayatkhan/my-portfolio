@@ -13,8 +13,10 @@
 <body>
   <header class="site-header">
     <a class="logo" href="index.html">SABER HAYAT KHAN</a>
+    <button class="theme-toggle" type="button">🌙 Dark mode</button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">☰ Menu</button>
     <nav aria-label="Main navigation">
-      <ul class="nav-list">
+      <ul class="nav-list" id="primary-navigation">
           <li><a href="index.html">Home</a></li>
           <li><a href="hobbies.html">Hobbies</a></li>
           <li><a href="media.html">Favourite Media</a></li>
@@ -63,23 +65,59 @@
       </div>
     </section>
 
-    <section class="card">
-      <h2>Send a message</h2>
-      <form action="#" method="post">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Your name" required>
-
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="you@example.com" required>
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
-
-        <button type="submit">Send message</button>
+    <section class="card" id="leave-review">
+      <h2>Leave a review</h2>
+      <p>Share your feedback about my portfolio. Your review will appear publicly on this page in this browser.
+      </p>
+      <form id="review-form" novalidate>
+        <div class="form-field">
+          <label for="review-name">Name</label>
+          <input type="text" id="review-name" name="name" autocomplete="name" placeholder="Your name" aria-describedby="name-error">
+          <small class="error-message" id="name-error"></small>
+        </div>
+        <div class="form-field">
+          <label for="review-email">Email</label>
+          <input type="email" id="review-email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error">
+          <small class="error-message" id="email-error"></small>
+        </div>
+        <fieldset class="rating-field form-field">
+          <legend>Rating</legend>
+          <div class="rating-options">
+            <label><input type="radio" name="rating" value="1"> 1 ★</label>
+            <label><input type="radio" name="rating" value="2"> 2 ★</label>
+            <label><input type="radio" name="rating" value="3"> 3 ★</label>
+            <label><input type="radio" name="rating" value="4"> 4 ★</label>
+            <label><input type="radio" name="rating" value="5"> 5 ★</label>
+          </div>
+          <small class="error-message" id="rating-error"></small>
+        </fieldset>
+        <div class="form-field">
+          <label for="review-comment">Comment</label>
+          <textarea id="review-comment" name="comment" rows="5" minlength="10" maxlength="200" placeholder="Write 10 to 200 characters" aria-describedby="comment-counter comment-error"></textarea>
+          <small id="comment-counter" class="character-counter">0/200 characters</small>
+          <small class="error-message" id="comment-error"></small>
+        </div>
+        <div class="form-field consent-field">
+          <label><input type="checkbox" id="review-consent" name="consent"> I agree my review can be shown on this page.</label>
+          <small class="error-message" id="consent-error"></small>
+        </div>
+        <button type="submit">Submit review</button>
+        <p id="form-success" class="success-message" role="status" aria-live="polite"></p>
       </form>
+    </section>
+
+    <section class="card" id="reviews-wall">
+      <div class="reviews-heading">
+        <h2>What visitors say</h2>
+        <span id="review-count" class="review-count">0 reviews</span>
+      </div>
+      <div id="reviews-list" class="reviews-list" aria-live="polite"></div>
+      <button id="clear-reviews" class="clear-reviews" type="button">Clear all reviews</button>
+      <p class="storage-note">Reviews are stored in this browser only using localStorage; they are not shared between visitors.</p>
     </section>
   </main>
 
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
   <footer class="site-footer">
     <p>&copy; 2026 SABER HAYAT KHAN &ndash; Roll No: 41106 &ndash; CSC 337, Iqra University Islamabad</p>
   </footer>

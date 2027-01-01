@@ -10,12 +10,13 @@
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<script src="js/script.js" defer></script>
 <body>
   <header class="site-header">
     <a class="logo" href="index.html">SABER HAYAT KHAN</a>
+    <button class="theme-toggle" type="button">🌙 Dark mode</button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">☰ Menu</button>
     <nav aria-label="Main navigation">
-      <ul class="nav-list">
+      <ul class="nav-list" id="primary-navigation">
           <li><a href="index.html" class="active" aria-current="page">Home</a></li>
           <li><a href="hobbies.html">Hobbies</a></li>
           <li><a href="media.html">Favourite Media</a></li>
@@ -52,6 +53,7 @@
     </section>
   </main>
 
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
   <footer class="site-footer">
     <p>&copy; 2026 SABER HAYAT KHAN &ndash; Roll No: 41106 &ndash; CSC 337, Iqra University Islamabad</p>
   </footer>
