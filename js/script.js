@@ -7,3 +7,5 @@
 document.addEventListener("DOMContentLoaded", () => {
   // Assignment 2 features will be added here.
 });
+
+document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("a[href^=http]").forEach(function (a) { a.target = "_blank"; a.rel = "noopener noreferrer"; }); });
