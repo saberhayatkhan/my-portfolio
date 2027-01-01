@@ -292,3 +292,5 @@ form button:hover { background: var(--brand-dark); }
 .video-card { margin-bottom: 1.3rem; }
 .video-card h3 { font-family: inherit; font-size: 1.05rem; margin-bottom: 0.45rem; }
 .video-card p { color: var(--muted); font-size: 0.9rem; margin-top: 0.35rem; }
+
+:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
